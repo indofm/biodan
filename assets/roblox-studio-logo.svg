@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="44" fill="#1C1F26"/>
+  <g transform="translate(128,128)">
+    <g transform="rotate(-12)">
+      <rect x="-78" y="-78" width="156" height="156" rx="14" fill="#E84142"/>
+      <rect x="-34" y="-34" width="68" height="68" rx="8" fill="#FFFFFF" transform="rotate(20)"/>
+    </g>
+  </g>
+</svg>
